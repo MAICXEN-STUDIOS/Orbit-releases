@@ -1,0 +1,15 @@
+{
+  "name": "Orbit",
+  "version": "1.0.0",
+  "latest_tag": "v1.0.0",
+  "latest_title": "Orbit v1.0.0",
+  "description": "Native macOS Liquid Glass radial workspace by MAICXEN EDGE for instant offline file conversion (46 formats), 39 studio tools, real-time AVAudioEngine DSP preview, and calibrated 64-band FFT spectrum analysis.",
+  "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/assets/logo.png",
+  "install_mac_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/install-mac.sh",
+  "dmg_filename": "Orbit-1.0.0-arm64.dmg",
+  "dmg_url": "https://github.com/MAICXEN-STUDIOS/Orbit-releases/releases/latest/download/Orbit-arm64.dmg",
+  "sha256": "38e7138939f8699978c9f2fa4d44a283ed8e607b677ed3dc5b845c4f3284f9ec",
+  "size_bytes": 78860402,
+  "minimum_os": "macOS 13.0+ (Apple Silicon)",
+  "updated_at": "2026-12-17T23:55:00Z"
+}
