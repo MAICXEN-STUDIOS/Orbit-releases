@@ -3,13 +3,13 @@
   "version": "1.0.1",
   "latest_tag": "v1.0.1",
   "latest_title": "Orbit v1.0.1",
-  "description": "Added native in-app automatic update detection, live download progress, SHA-256 checksum verification, and 1-click automatic DMG install & restart.",
+  "description": "Auto-updater nativo in-app",
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/assets/logo.png",
   "install_mac_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/install-mac.sh",
   "dmg_filename": "Orbit-1.0.1-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/Orbit-releases/releases/latest/download/Orbit-arm64.dmg",
-  "sha256": "25c11234f33dbebb0fb7b7b377ae8e9fe43ee662c8c3d3c27086be3addf1cb07",
-  "size_bytes": 79103338,
+  "sha256": "53721438904a8f9b4f45497d3756f1e78a0b56e7a783a72b020e60786e66ceaa",
+  "size_bytes": 79103421,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2026-12-17T23:58:00Z"
+  "updated_at": "2026-12-17T23:18:44Z"
 }
