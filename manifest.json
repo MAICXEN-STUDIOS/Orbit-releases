@@ -1,15 +1,15 @@
 {
   "name": "Orbit",
-  "version": "1.0.1",
-  "latest_tag": "v1.0.1",
-  "latest_title": "Orbit v1.0.1",
-  "description": "Auto-updater nativo in-app",
+  "version": "1.0.2",
+  "latest_tag": "v1.0.2",
+  "latest_title": "Orbit v1.0.2",
+  "description": "Fixed continuous vertical window movement during file processing by isolating the progress bar animation with TimelineView and locking NSPanel sizing; added optional Apple Developer ID signing support.",
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/assets/logo.png",
   "install_mac_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/install-mac.sh",
-  "dmg_filename": "Orbit-1.0.1-arm64.dmg",
+  "dmg_filename": "Orbit-1.0.2-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/Orbit-releases/releases/latest/download/Orbit-arm64.dmg",
-  "sha256": "53721438904a8f9b4f45497d3756f1e78a0b56e7a783a72b020e60786e66ceaa",
-  "size_bytes": 79103421,
+  "sha256": "dfd5b9ae264a18f07e7a8b44e9043741d8d8a45ee420ea06b326b7191c45b84c",
+  "size_bytes": 79103645,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2026-12-17T23:18:44Z"
+  "updated_at": "2026-12-17T23:27:21Z"
 }
