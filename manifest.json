@@ -1,15 +1,15 @@
 {
   "name": "Orbit",
-  "version": "1.0.2",
-  "latest_tag": "v1.0.2",
-  "latest_title": "Orbit v1.0.2",
-  "description": "Bug fix",
+  "version": "1.1.0",
+  "latest_tag": "v1.1.0",
+  "latest_title": "Orbit v1.1.0",
+  "description": "Fix conversioni WAV 600MB+/MKV, supporto completo Modelli 3D e 4a ruota Pro Tools",
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/assets/logo.png",
   "install_mac_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/install-mac.sh",
-  "dmg_filename": "Orbit-1.0.2-arm64.dmg",
+  "dmg_filename": "Orbit-1.1.0-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/Orbit-releases/releases/latest/download/Orbit-arm64.dmg",
-  "sha256": "c62d265f6858a4ea7d82e8fb5723b3b558771f81b92e2175a025e17a48134142",
-  "size_bytes": 79103648,
+  "sha256": "0b94cc17c1bfda86c8f034efc39a0b74f548ca84a3ef828d0f63fa3f2807d742",
+  "size_bytes": 79175239,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2026-12-17T23:31:24Z"
+  "updated_at": "2026-12-29T23:20:46Z"
 }
