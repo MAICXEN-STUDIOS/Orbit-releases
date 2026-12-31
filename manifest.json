@@ -8,8 +8,8 @@
   "install_mac_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/install-mac.sh",
   "dmg_filename": "Orbit-1.1.0-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/Orbit-releases/releases/latest/download/Orbit-arm64.dmg",
-  "sha256": "0b94cc17c1bfda86c8f034efc39a0b74f548ca84a3ef828d0f63fa3f2807d742",
-  "size_bytes": 79175239,
+  "sha256": "34ba364ac8715f5e51e0d60ada2172f04ac72fb633e7387785e122821cabb872",
+  "size_bytes": 79175234,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2026-12-29T23:20:46Z"
+  "updated_at": "2026-12-31T00:16:28Z"
 }
