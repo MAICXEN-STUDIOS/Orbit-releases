@@ -1,15 +1,15 @@
 {
   "name": "Orbit",
-  "version": "1.2.0",
-  "latest_tag": "v1.2.0",
-  "latest_title": "Orbit v1.2.0",
-  "description": "Supporto URL trascinati e file .webloc/.url, download YouTube, Spotify (brani e playlist) e 1000+ siti via yt-dlp integrato",
+  "version": "1.2.1",
+  "latest_tag": "v1.2.1",
+  "latest_title": "Orbit v1.2.1",
+  "description": "Scelta cartella per URL dal browser, cancellazione reale yt-dlp/ffmpeg e fix playlist Mix YouTube",
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/assets/logo.png",
   "install_mac_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/install-mac.sh",
-  "dmg_filename": "Orbit-1.2.0-arm64.dmg",
+  "dmg_filename": "Orbit-1.2.1-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/Orbit-releases/releases/latest/download/Orbit-arm64.dmg",
-  "sha256": "94188bc2cc81948a7f0e5e50d926c1f6db9962a060f12a56f124a7415183be77",
-  "size_bytes": 116798160,
+  "sha256": "b7fd26e9ba28b0a6455a9b246046908cc32c2698fa87c10ee88eaed2d8ccc5ab",
+  "size_bytes": 116781734,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2027-01-02T01:00:06Z"
+  "updated_at": "2027-01-02T01:17:57Z"
 }
