@@ -1,15 +1,15 @@
 {
   "name": "Orbit",
-  "version": "1.1.0",
-  "latest_tag": "v1.1.0",
-  "latest_title": "Orbit v1.1.0",
-  "description": "Fix conversioni WAV 600MB+/MKV, supporto completo Modelli 3D e 4a ruota Pro Tools",
+  "version": "1.2.0",
+  "latest_tag": "v1.2.0",
+  "latest_title": "Orbit v1.2.0",
+  "description": "Supporto URL trascinati e file .webloc/.url, download YouTube, Spotify (brani e playlist) e 1000+ siti via yt-dlp integrato",
   "logo_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/assets/logo.png",
   "install_mac_url": "https://raw.githubusercontent.com/MAICXEN-STUDIOS/Orbit-releases/main/install-mac.sh",
-  "dmg_filename": "Orbit-1.1.0-arm64.dmg",
+  "dmg_filename": "Orbit-1.2.0-arm64.dmg",
   "dmg_url": "https://github.com/MAICXEN-STUDIOS/Orbit-releases/releases/latest/download/Orbit-arm64.dmg",
-  "sha256": "34ba364ac8715f5e51e0d60ada2172f04ac72fb633e7387785e122821cabb872",
-  "size_bytes": 79175234,
+  "sha256": "94188bc2cc81948a7f0e5e50d926c1f6db9962a060f12a56f124a7415183be77",
+  "size_bytes": 116798160,
   "minimum_os": "macOS 13.0+ (Apple Silicon)",
-  "updated_at": "2026-12-31T00:16:28Z"
+  "updated_at": "2027-01-02T01:00:06Z"
 }
